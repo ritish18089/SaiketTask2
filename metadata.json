@@ -1,0 +1,8 @@
+{
+  "name": "Gallery Editor",
+  "description": "A premium Android Image Gallery and Editor application built with Java and XML.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

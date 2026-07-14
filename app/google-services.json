@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "3752567568",
+    "project_id": "gallery-c3198",
+    "storage_bucket": "gallery-c3198.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:3752567568:android:1bdf2e5748d0f0325cfb95",
+        "android_client_info": {
+          "package_name": "com.aistudio.galleryeditor.kzmplo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFN9phtH-UMeBcpZ7hW-DjstAMFYkViCg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
