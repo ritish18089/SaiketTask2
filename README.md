@@ -1,21 +1,152 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# GalleryEditor - 💫 Turn Moments into Masterpieces
+A brief description of what this project does and who it's for.
 
-# Run and deploy your AI Studio app
+## 🌟 Overview
+Gallery Editor is a modern Android application developed using Java and Android Studio that enables users to organize, manage, and edit their photos and videos through a clean and intuitive interface. The application provides essential image editing tools such as crop, adjust, frame, and markup, along with gallery management, favorites, camera integration, and secure user authentication. Designed with Material Design 3, the app delivers a smooth and responsive user experience while ensuring efficient media management.
 
-This contains everything you need to run your app locally.
+## 🚀 Features
+### 🔐 Authentication
+- User Registration
+- Secure Login
+- Logout
+- Change Password
+- Editable User Profile
 
-View your app in AI Studio: https://ai.studio/apps/b13436ca-7919-4166-80c6-87c2d6da28b4
+### 🖼 Gallery Management
+- Browse Photos & Videos
+- View All Media
+- Images Tab
+- Videos Tab
+- Albums
+- Search Media
+- Grid Layout
 
-## Run Locally
+### 📷 Camera
+- Capture Photos
+- Camera Integration
+- Instant Gallery Refresh
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
+### 🎨 Image Editing
+- Crop Images
+- Adjust Brightness
+- Adjust Contrast
+- Shadows & Highlights
+- Frames
+- Markup Tools
+- Export Edited Images
+
+### ⭐ Favorites
+- Add/Remove Favorites
+- Favorite Images
+- Favorite Videos
+- Search Favorites
+
+### 👤 Profile
+- Profile Picture
+- Username
+- Email
+- Edit Profile
+- Theme Selection
+- About App
+
+### 🌙 Theme
+- System Theme
+- Light Theme
+- Dark Theme
+
+### ℹ About
+- Privacy Policy
+- Terms & Conditions
+
+## 🛠 Technology Stack
+### Frontend
+- Java
+- XML
+- Material Design 3
+
+### Backend
+- Firebase Authentication
+- Cloud Firestore
+
+### Android Components
+- RecyclerView
+- GridLayoutManager
+- CameraX
+- MediaStore
+- Glide
+
+### Development Tools
+- Android Studio
+- Firebase Console
+- Git & GitHub
+
+## 📂 Architecture
+The Gallery Editor application follows a layered architecture, where each layer is responsible for a specific task. This separation improves maintainability, scalability, and performance.
+- **User:** The user interacts with the application through features such as Login, Gallery, Camera, Image Editor, Favorites, and Profile.
+- **Android UI Layer:** This layer contains the Activities, RecyclerViews, and Material Design UI components that display data and handle user interactions.
+- **Business Logic Layer:** This layer processes user requests and manages the application's core functionalities, including authentication, gallery management, camera operations, image editing, favorites, profile management, and theme settings.
+- **Firebase Authentication & Cloud Firestore:** Firebase Authentication provides secure user login and account management, while Cloud Firestore stores user information, profile details, favorites, and application settings.
+- **MediaStore / CameraX:** MediaStore is used to access photos and videos stored on the device, whereas CameraX enables image capture directly from within the application.
+- **Device Photos & Videos:** This is the local storage where all photos and videos are stored. The application retrieves and displays media using MediaStore without duplicating files.
+<img src="https://github.com/ritish18089/SaiketTask2/blob/main/agallery.png" height="1000px" width="1000px" >
+
+## 🎯  Application Work Flow
+<img src="https://github.com/ritish18089/SaiketTask2/blob/main/aaga.png" height="1000px" width="1000px" >
+
+## 🧪 Testing Strategy
+### Functional Testing
+- User Registration
+- Login
+- Logout
+- Gallery Loading
+- Camera Functionality
+- Image Editing
+- Favorites
+- Theme Switching
+
+### UI Testing
+- Responsive Layout
+- Dark & Light Theme
+- Navigation Testing
+- Screen Rotation
+
+### Integration Testing
+- Firebase Authentication
+- Firestore Database
+- CameraX
+- MediaStore
+
+### Performance Testing
+- Gallery Loading Speed
+- Image Preview Performance
+- RecyclerView Scrolling
+- Memory Usage
+
+### User Acceptance Testing
+- Easy Navigation
+- Editing Workflow
+- Camera Operations
+- Profile Management
+
+## 📸 Screenshots
 
 
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
+## ⚙ Installation
+### Prerequisites
+- Android Studio Hedgehog or above
+- JDK 17
+- Android SDK 34+
+- Firebase Project
+- google-services.json
+
+### Steps
+- **Clone the repository:** git clone https://github.com/ritish18089/SaiketTask2.git
+- Open the project in Android Studio.
+- Add google-services.json to the app/ folder.
+- Sync Gradle.
+- Build the project.
+- Run the application on an emulator or Android device.
+
+## 📱Download APK
+Click below to download the latest version of GalleryEditor
+[APK File](https://github.com/ritish18089/SaiketTask2/releases/download/v1.0.0/GalleryEditor.apk)
