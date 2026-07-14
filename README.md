@@ -129,7 +129,47 @@ The Gallery Editor application follows a layered architecture, where each layer 
 - Profile Management
 
 ## 📸 Screenshots
+### 🚀 Splash Screen
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask2/blob/main/1.jpeg"  height="500px"></p>
 
+### 🔐 Login Screen
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask2/blob/main/2.jpeg"  height="500px"></p>
+
+### 📝 Signup Screen
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask2/blob/main/3.jpeg"  height="500px"></p>
+
+### 🏠 Home Screen
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask2/blob/main/4.jpeg"  height="500px"></p>
+
+### 🖼️ Gallery Screen
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask2/blob/main/5.jpeg"  height="500px"></p>
+
+### 🔍 Image Preview
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask2/blob/main/6.jpeg"  height="500px"></p>
+
+### ✂️ Crop Tool
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask2/blob/main/7.jpeg"  height="500px"></p>
+
+### 🎚️ Adjust Tool
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask2/blob/main/8.jpeg"  height="500px"></p>
+
+### 🖼️ Frame Tool
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask2/blob/main/9.jpeg"  height="500px"></p>
+
+### ✏️ Markup Tool
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask2/blob/main/10.jpeg"  height="500px"></p>
+
+### ⭐ Favorites Screen
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask2/blob/main/11.jpeg"  height="500px"></p>
+
+### 📷 Camera Screen
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask2/blob/main/12.jpeg"  height="500px"></p>
+
+### 👤 Profile Screen
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask2/blob/main/13.jpeg"  height="500px"></p>
+
+### ℹ️ About App Screen
+<p align="center"><img src="https://github.com/ritish18089/SaiketTask2/blob/main/14.jpeg"  height="500px"></p>
 
 ## ⚙ Installation
 ### Prerequisites
