@@ -187,6 +187,14 @@ The Gallery Editor application follows a layered architecture, where each layer 
 - Build the project.
 - Run the application on an emulator or Android device.
 
+## 🎯Future Enhancements
+- Cloud Backup & Synchronization
+- AI-Powered Photo Enhancement
+- Advanced Video Editing
+- Premium Filters & Effects
+- Secure Private Gallery (PIN/Fingerprint)
+- One-Tap Social Media Sharing
+
 ## 📱Download APK
 Click below to download the latest version of GalleryEditor
 [APK File](https://github.com/ritish18089/SaiketTask2/releases/download/v1.0.0/GalleryEditor.apk)
